@@ -4,7 +4,7 @@ Estudante de Ciências da Computação, aprendendo e desenvolvendo meus primeiro
 
 ## 🌱 Sobre mim
 
-- 🎓 Estudando [Ciências da Computação] na [UFMA]
+- 🎓 Estudando Ciências da Computação na UFMA
 - 💻 Experiência em python, C e javascript.
 
 ## 🛠️ Tecnologias
